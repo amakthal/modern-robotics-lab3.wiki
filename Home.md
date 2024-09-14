@@ -31,7 +31,7 @@ from interbotix_xs_modules.xs_robot.arm import InterbotixManipulatorXS
 
 def main():
     # Define joint angles in radians. Replace 'joint1', 'joint2', etc. with actual values.
-    joint_positions = [joint1, joint2, joint3, joint4]
+    joint_positions = [0, 0, 0, 0]
 
     # Initialize the robot with specified model, arm group, and gripper
     bot = InterbotixManipulatorXS(
